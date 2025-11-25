@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NTCU UAV 完美迷宮</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="mazeName">迷宮名稱</label>
+                <input type="text" id="mazeName" placeholder="NTCU UAV 完美迷宮">
+            </div>
+
+            <div class="control-group">
+                <label for="mazeWidth">迷宮寬度 (X)</label>
+                <input type="number" id="mazeWidth" min="20" max="200" value="40">
+            </div>
+
+            <div class="control-group">
+                <label for="mazeHeight">迷宮高度 (Y)</label>
+                <input type="number" id="mazeHeight" min="20" max="200" value="20">
+            </div>
+
+            <div class="control-group">
+                <label for="mazeStyle">繪製風格</label>
+                <select id="mazeStyle">
+                    <option value="chalk">彩色粉筆 (Chalk)</option>
+                    <option value="solid">實心線條 (Solid)</option>
+                    <option value="bush">灌木 (Bush)</option>
+                </select>
+            </div>
+
+            <div class="actions">
+                <button id="btnGenerate" class="primary-btn">開始設計</button>
+                <button id="btnTogglePath" class="secondary-btn">顯示路徑</button>
+            </div>
+        </div>
+        <h2 style="text-align: center;" id="mazeTitleDisplay">NTCU UAV 完美迷宮</h2>
+        <main class="maze-container">
+
+            <p>
+                <canvas id="mazeCanvas"></canvas>
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
